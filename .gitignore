@@ -1,0 +1,8 @@
+/build/
+.vscode/
+.vs/
+out/
+
+# Apple
+.DS_Store
+__MACOSX/
